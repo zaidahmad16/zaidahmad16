@@ -4,11 +4,24 @@
 
 Computer Science at Carleton University · AI and Machine Learning stream · Ottawa, Canada
 
-[![Portfolio](https://img.shields.io/badge/zaidahmad.dev-000?style=flat-square&logo=safari&logoColor=white)](https://zaidahmad.dev)&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/zaid-ahmad-ba9b10224)&nbsp;
-[![Email](https://img.shields.io/badge/Email-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:zaidahmad8060@gmail.com)
+[![Portfolio](https://img.shields.io/badge/zaidahmad.dev-0D1117?style=flat-square&logo=safari&logoColor=5EEAD4)](https://zaidahmad.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logoColor=5EEAD4)](https://linkedin.com/in/zaid-ahmad-ba9b10224) [![Email](https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=5EEAD4)](mailto:zaidahmad8060@gmail.com)
 
 </div>
+
+<br/>
+
+<table align="center">
+<tr>
+<td><img src="https://github-readme-stats.vercel.app/api?username=zaidahmad16&show_icons=true&hide_rank=true&hide_title=true&hide_border=true&bg_color=0D1117&title_color=5EEAD4&icon_color=5EEAD4&text_color=C9D1D9&count_private=true&disable_animations=true" alt="GitHub stats for zaidahmad16" /></td>
+<td><img src="https://streak-stats.demolab.com/?user=zaidahmad16&hide_border=true&background=0D1117&ring=FF7A59&fire=FF7A59&currStreakLabel=5EEAD4&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=6E7681&disable_animations=true" alt="GitHub streak for zaidahmad16" /></td>
+</tr>
+</table>
+
+<div align="center">
+<img src="https://ghchart.rshah.org/5EEAD4/zaidahmad16" width="100%" alt="zaidahmad16's contribution graph" />
+</div>
+
+<br/>
 
 ## Projects
 
@@ -24,23 +37,17 @@ Free map of Ontario road test routes. Reconstructs 13 routes across 3 test centr
 
 `Python` `PaddleOCR` `pyosmium` `HDBSCAN` `FastAPI` `PostgreSQL` `React` `Leaflet`
 
-### [Salah](https://github.com/zaidahmad16/Salah) · [write-up](https://zaidahmad.dev/projects/salah)
+### [RPi Packet Analyzer](https://github.com/zaidahmad16/rpi-packet-analyzer) · [write-up](https://zaidahmad.dev/projects/rpi-packet-analyzer)
 
-Prayer times app for the Linux Mint desktop. Shows your mosque's own published timetable, and when it can't download that, reproduces it from a calculation method fitted to the timetable: 99.2% of times exact against my mosque, never more than a minute off. GTK4 window plus a Cinnamon panel applet with reminders.
+Real-time traffic analyzer for a Raspberry Pi 5. Hand-decodes 13 protocols off a raw `AF_PACKET` socket with no capture library and no third-party Python packages, backed by a C engine parsing 3.8M packets/s, with an Isolation Forest flagging anomalies fixed thresholds missed.
 
-`Python` `GTK4` `libadwaita` `GJS` `Cinnamon`
+`Python` `C` `scikit-learn` `Raw Sockets` `Prometheus` `Grafana`
 
 ### [Nintendo DS Business Card](https://github.com/zaidahmad16/DS_Business_Card)
 
 A business card that boots on a Nintendo DS. Play a short game and get my contact info at the end. Written in C.
 
 `C` `NDS SDK` `ARM`
-
-### [Ghost Hunting Simulation](https://github.com/zaidahmad16/COMP2401-Final-Project)
-
-Multithreaded simulation in C. Each actor runs on its own POSIX thread over shared memory, no deadlocks after 1,000+ ticks.
-
-`C` `POSIX Threads` `Semaphores`
 
 ## Skills
 
